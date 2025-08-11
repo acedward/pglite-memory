@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run main.ts"
+  },
+  "nodeModulesDir": "auto",
+  "imports": {
+    "pg-gateway": "npm:pg-gateway@~0.3.0-beta.4",
+    "pg": "npm:pg@^8.14.0",
+    "pg-tx": "npm:pg-tx@^1.0.1"
+  }
+}
